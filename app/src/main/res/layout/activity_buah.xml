@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C8F7C5">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <!-- Judul -->
+        <TextView
+            android:id="@+id/tvTitleBuah"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Belajar Buah"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#004D1A"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Grid semua gambar buah -->
+        <GridLayout
+            android:id="@+id/gridBuah"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:alignmentMode="alignMargins"
+            android:columnCount="4"
+            android:rowOrderPreserved="false"
+            android:useDefaultMargins="true">
+
+            <!-- Baris 1 -->
+            <ImageView android:id="@+id/img_apel" app:srcCompat="@drawable/apel" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Apel" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_jeruk" app:srcCompat="@drawable/jeruk" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Jeruk" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_kiwi" app:srcCompat="@drawable/kiwi" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Kiwi" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_pir" app:srcCompat="@drawable/pir" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Pir" android:clickable="true" android:focusable="true"/>
+
+            <!-- Baris 2 -->
+            <ImageView android:id="@+id/img_mangga" app:srcCompat="@drawable/mangga" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Mangga" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_stroberi" app:srcCompat="@drawable/stroberi" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Stroberi" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_pisang" app:srcCompat="@drawable/pisang" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Pisang" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_semangka" app:srcCompat="@drawable/semangka" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Semangka" android:clickable="true" android:focusable="true"/>
+
+            <!-- Baris 3 -->
+            <ImageView android:id="@+id/img_nanas" app:srcCompat="@drawable/nanas" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Nanas" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_lemon" app:srcCompat="@drawable/lemon" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Lemon" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_pepaya" app:srcCompat="@drawable/pepaya" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Pepaya" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_anggur" app:srcCompat="@drawable/anggur" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Anggur" android:clickable="true" android:focusable="true"/>
+
+            <!-- Baris 4 -->
+            <ImageView android:id="@+id/img_jambu" app:srcCompat="@drawable/jambu" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Jambu" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_melon" app:srcCompat="@drawable/melon" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Melon" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_alpukat" app:srcCompat="@drawable/alpukat" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Alpukat" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_ceri" app:srcCompat="@drawable/ceri" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Ceri" android:clickable="true" android:focusable="true"/>
+
+            <!-- Baris 5 -->
+            <ImageView android:id="@+id/img_delima" app:srcCompat="@drawable/delima" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Delima" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_durian" app:srcCompat="@drawable/durian" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Durian" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_salak" app:srcCompat="@drawable/salak" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Salak" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/img_nangka" app:srcCompat="@drawable/nangka" android:layout_width="70dp" android:layout_height="70dp" android:contentDescription="Nangka" android:clickable="true" android:focusable="true"/>
+        </GridLayout>
+
+        <!-- Tombol kembali ke Menu -->
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="40dp"
+            android:background="@drawable/bg_circle_white"
+            app:srcCompat="@drawable/ic_arrow_back"
+            app:tint="#004D1A"
+            android:contentDescription="Kembali ke Menu"/>
+
+    </LinearLayout>
+</ScrollView>
+
+
+

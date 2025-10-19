@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C8F7C5"
+    tools:context=".HewanActivity">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:padding="16dp">
+
+        <!-- Judul -->
+        <TextView
+            android:text="BINATANG"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#004D1A"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:gravity="center" />
+
+        <!-- Grid Hewan -->
+        <GridLayout
+            android:id="@+id/gridHewan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:alignmentMode="alignMargins"
+            android:columnCount="4"
+            android:useDefaultMargins="true">
+
+            <!-- Hewan halaman pertama -->
+            <ImageView android:id="@+id/img_panda" android:src="@drawable/panda" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Panda" />
+            <ImageView android:id="@+id/img_kuda" android:src="@drawable/kuda" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Kuda" />
+            <ImageView android:id="@+id/img_ayam" android:src="@drawable/ayam" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Ayam" />
+            <ImageView android:id="@+id/img_bebek" android:src="@drawable/bebek" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Bebek" />
+
+            <ImageView android:id="@+id/img_kambing" android:src="@drawable/kambing" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Kambing" />
+            <ImageView android:id="@+id/img_sapi" android:src="@drawable/sapi" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Sapi" />
+            <ImageView android:id="@+id/img_merak" android:src="@drawable/merak" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Merak" />
+            <ImageView android:id="@+id/img_badak" android:src="@drawable/badak" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Badak" />
+
+            <!-- Hewan halaman kedua -->
+            <ImageView android:id="@+id/img_belalang" android:src="@drawable/belalang" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Belalang" />
+            <ImageView android:id="@+id/img_kumbang" android:src="@drawable/kumbang" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Kumbang" />
+            <ImageView android:id="@+id/img_kalelawar" android:src="@drawable/kelelawar" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Kelelawar" />
+            <ImageView android:id="@+id/img_lalat" android:src="@drawable/lalat" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Lalat" />
+
+            <ImageView android:id="@+id/img_ulat" android:src="@drawable/ulat" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Ulat" />
+            <ImageView android:id="@+id/img_beruang" android:src="@drawable/beruang" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Beruang" />
+            <ImageView android:id="@+id/img_burung_hantu" android:src="@drawable/burung_hantu" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Burung Hantu" />
+            <ImageView android:id="@+id/img_gorila" android:src="@drawable/gorila" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Gorila" />
+
+            <ImageView android:id="@+id/img_tikus" android:src="@drawable/tikus" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Tikus" />
+            <ImageView android:id="@+id/img_iguana" android:src="@drawable/iguana" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Iguana" />
+            <ImageView android:id="@+id/img_cicak" android:src="@drawable/cicak" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Cicak" />
+            <ImageView android:id="@+id/img_kura" android:src="@drawable/kura" android:layout_width="80dp" android:layout_height="80dp" android:contentDescription="Kura-kura" />
+        </GridLayout>
+
+        <!-- Tombol kembali -->
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/bg_circle_white"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="#004D1A"
+            android:contentDescription="Kembali ke menu" />
+    </LinearLayout>
+</ScrollView>
+

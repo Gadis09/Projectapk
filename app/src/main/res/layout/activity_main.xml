@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C7FF9B"
+    tools:context=".MainActivity">
+
+    <!-- EDUFUN -->
+
+    <!-- Dino (kiri bawah) -->
+
+    <!-- Bercak hijau kiri atas -->
+
+    <ImageView
+        android:id="@+id/letters_edu_fun.png"
+        android:layout_width="400dp"
+        android:layout_height="250dp"
+        android:layout_marginBottom="4dp"
+        android:src="@drawable/letters_edu_fun"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/dino_png"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <ImageView
+        android:id="@+id/dino_png"
+        android:layout_width="341dp"
+        android:layout_height="723dp"
+        android:layout_marginBottom="4dp"
+        android:src="@drawable/dino"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.628"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/spot_top_left"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:src="@drawable/spot_green"
+        android:rotation="180"
+        android:alpha="0.4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Bercak hijau kanan bawah -->
+    <ImageView
+        android:id="@+id/spot_bottom_right"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:src="@drawable/spot_green"
+        android:alpha="0.4"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <!-- Tombol MULAI -->
+    <Button
+        android:id="@+id/btnMulai"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MULAI"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:backgroundTint="#00954E"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginBottom="60dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
+

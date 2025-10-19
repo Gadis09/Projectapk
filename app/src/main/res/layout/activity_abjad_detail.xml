@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C8F7C5"
+    android:padding="24dp">
+
+    <!-- Gambar Huruf -->
+    <ImageView
+        android:id="@+id/imgHuruf"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_centerInParent="true"
+        android:contentDescription="Gambar Huruf"
+        android:src="@drawable/a"
+        android:layout_marginBottom="60dp" />
+
+    <!-- Teks Huruf -->
+    <TextView
+        android:id="@+id/txtHuruf"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="A"
+        android:textColor="#004D1A"
+        android:textStyle="bold"
+        android:textSize="48sp"
+        android:layout_below="@id/imgHuruf"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp" />
+
+    <!-- Tombol kiri -->
+    <ImageButton
+        android:id="@+id/btnPrev"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:background="@drawable/bg_circle_white"
+        app:srcCompat="@drawable/ic_arrow_back"
+        app:tint="#004D1A"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="16dp"
+        android:contentDescription="Huruf sebelumnya" />
+
+    <!-- Tombol kanan -->
+    <ImageButton
+        android:id="@+id/btnNext"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:background="@drawable/bg_circle_white"
+        app:srcCompat="@drawable/ic_arrow_forward"
+        app:tint="#004D1A"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="16dp"
+        android:contentDescription="Huruf selanjutnya" />
+
+</RelativeLayout>
+
+
